@@ -1,6 +1,6 @@
 # ANN-2 · Architektur Neuronaler Netze für Generative KI 2
 
-Begleit-Notebooks zur Vorlesung im Wintersemester 2026/27 an der Hochschule Worms (Prof. Dr. Stephan Kurpjuweit). Je Lerneinheit gibt es einen Ordner `LExx` mit dem Notebook und den Daten.
+Begleit-Notebooks zur Vorlesung im Wintersemester 2026/27 an der Hochschule Worms (Prof. Dr. Stephan Kurpjuweit). Je Lerneinheit gibt es einen Ordner `LExx` mit dem Notebook und den Daten. Der Ordner `LE00` enthält ein Notebook zum Selbststudium (Lerneinheit 0), das NumPy und PyTorch so weit einführt, wie die Kurs-Notebooks es brauchen.
 
 Sie können die Notebooks auf drei Wegen nutzen. An den Notebooks selbst ändert sich dabei nichts.
 
@@ -49,6 +49,7 @@ Im Laufe des Semesters kommt ein JupyterHub auf dem GPU-Server der Hochschule da
 | Datei | Zweck |
 |---|---|
 | `LExx/LExx_notebook.ipynb` | Begleit-Notebook der Lerneinheit mit Übungen und Prüfzellen |
+| `LE00/LE00_workbook.ipynb` | Lerneinheit 0, Selbststudium: NumPy und PyTorch für die Kurs-Notebooks |
 | `LE02/the-verdict.txt` | Beispieltext (Edith Wharton, gemeinfrei) |
 | `LE02/goethe.txt` | Texte von Johann Wolfgang von Goethe (gemeinfrei) |
 | `start_lokal.bat`, `start_lokal.command`, `start_lokal.sh` | Startskripte für JupyterLab |
